@@ -1,1 +1,1 @@
-Welcome to the souls.txt wiki!
+Souls.txt é um pequeno RPG textual baseado em console que apresenta um enredo de fantasia. O usuário assume o papel de um herói em um mundo mágico que está sendo ameaçado por uma força maligna liderada pelo Rei Demônio. A história é dividida em atos, cada ato é composto por três ou mais e partes, e o jogador deve tomar algumas decisões ao longo do caminho que poderão afetar o resultado da historia.
