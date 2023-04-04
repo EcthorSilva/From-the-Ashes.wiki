@@ -1,5 +1,4 @@
 # Bem vindo a documentação de Souls.txt
-###### Um jogo de ficção interativa em texto desenvolvido em Java.
 
 Nesta documentação, você encontrará informações sobre como jogar, como as funções auxiliares utilizadas na estrutura do jogo funcionam, e o enredo da história.
 
