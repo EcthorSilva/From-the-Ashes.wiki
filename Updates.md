@@ -8,7 +8,7 @@
 - Adicionei uma função com o objetivo de limpar o console e auxiliar na leitura das informações;
 - Adicionei uma função que adiciona um pequeno atraso nos textos apresentados no console para dar impressão de jogo antigo.
 
-#### ([#d9dc45b](https://github.com/EcthorSilva/souls.txt/pull/3))
+#### Feb 24, 2023 ([#d9dc45b](https://github.com/EcthorSilva/souls.txt/pull/3))
 - Adicionei um atributo de destreza para ser usado posteriormente;
 - Refiz todo a aventura para dar mais opções ao jogador e deixar o jogo dinâmico.
 
