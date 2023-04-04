@@ -1,4 +1,4 @@
-> Nota: Estou trazendo todas as atualizações presentes no README.md para a Wiki, lá vou deixar apenas as ultimas atualizações que estou fazendo, assim teremos uma boa leitura de todas as informações. Lembrando que temos todas as notas de atualizações nos Pull Requests fechados.
+> Nota: Estou transferindo todas as atualizações presentes no README.md para a Wiki. Lá, deixarei apenas as últimas atualizações que estou trabalhando para facilitar a leitura e deixar as informações mais organizadas.
 
 ### Feb 23, 2023 ([#62f8370](https://github.com/EcthorSilva/souls.txt/pull/1))
 - Alterei o script de cada um dos personagens para que os danos sejam aleatórios, mas com base nos status predefinidos.
