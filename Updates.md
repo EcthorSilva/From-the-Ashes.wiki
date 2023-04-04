@@ -29,26 +29,26 @@
 - Fiz um novo balanceamento nos status dos monstros para dar uma dificuldade elevada ao jogo;
 - Deixei algumas saídas comentadas temporariamente para facilitar a visualização das informações no console enquanto termino de ajustar alguns pontos do jogo.
 
-### Mar 7, 2023 (#)
+### Mar 7, 2023 ([#1e8bdee](https://github.com/EcthorSilva/souls.txt/pull/8))
 - Alterei o sistema de defesa para o personagem só tomar metade do dano quando estiver defendendo.
 
-### Mar 7, 2023 (#)
+### Mar 7, 2023 ([#52fe2cb](https://github.com/EcthorSilva/souls.txt/pull/9))
 - Fiz uma pesquisa e vi que seria melhor alterar os atributos para protected para permitir acesso direto pelas subclasses;
 - Organizei o código para agrupar os getters e setters dos atributos.
 
-### Mar 22, 2023 (#)
+### Mar 22, 2023 ([#0556fed](https://github.com/EcthorSilva/souls.txt/pull/10))
 - Iniciei o processo de refatoração do código começando com a classe personagem;
 - Fiz algumas alterações na classe `Game.Java` adicionando a função a função `clearConsole()` e `delay()` com o intuito de facilitar a leitura do jogador durante o jogo;
 - Criei uma função para exibir a vida do personagem e do monstro, assim podemos tomar melhores decisões durante a batalha.
 
-### Mar 22, 2023 (#)
+### Mar 22, 2023 ([#70c8b82](https://github.com/EcthorSilva/souls.txt/pull/11))
 - Adicionei um status de defesa para o personagem, agora é exibido o dano pela metade caso o status de defesa seja verdadeiro;
 > Nota: No início da batalha a variável "defender" é definida como "false". Se o jogador optar por "defender", o jogo atribuirá o valor "true" à variável "defender". O monstro atacará e o status de "defesa" passará por uma condicional. Se o valor de "defender" for diferente de "falso", o jogo exibirá metade do dano causado pelo monstro e reatribuirá novamente o valor "falso" à variável "defender".
 
-### Mar 24, 2023 (#)
+### Mar 24, 2023 ([#832bbc1](https://github.com/EcthorSilva/souls.txt/pull/12))
 - Troquei alguns `println` para `printf`.
 
-### Apr 3, 2023 (#)
+### Apr 3, 2023 ([#02eee69](https://github.com/EcthorSilva/souls.txt/pull/13))
 - Criei uma função para saber se o personagem ainda esta vivo; 
 - No momento fiz uma função para criar o personagem, assim posso usar o mesmo personagem em varias funções diferentes;
 - Estou alterando completamente a historia do jogo, acho que já é a terceira vez, e separando cada parte em Atos;
