@@ -14,3 +14,18 @@ A **opção 1** apresenta uma breve introdução do enredo do jogo, a **opção 
 Existem várias funções auxiliares que são usadas na estrutura do jogo como, por exemplo, `delay()` que adiciona um atraso para dar uma sensação mais realista ao jogo, temos também a função `clearConsole()` que limpa o console para remover mensagens antigas e manter o console do jogo limpo e organizado. Para as batalhas temos a função `gerarMonstroAleatorio()` que é usada para gerar aleatoriamente um monstro para lutar contra o jogador, esta função esta ligada ao `loopBatalha()` que controla o combate e atualiza as estatísticas do personagem e do monstro a cada turno.
 
 > Nota: Durante a toda a documentação vou separar algumas partes do código para explica a logica por trás de cada uma delas.
+
+### Principais Funcionalidades
+
+- Seleção da classe do personagem;
+- Exploração;
+- Combate por turno.
+
+## Como utilizar
+Para utilizar o jogo, é necessário ter instalado uma IDE para a linguagem Java, como Eclipse ou IntelliJ IDEA. Após clonar ou baixar o repositório, abra o projeto na IDE e execute a classe __"Game.java"__ para iniciar o jogo.
+
+## Contribuição
+Este projeto foi desenvolvido para fins educacionais, portanto, não aceitamos contribuições para o mesmo. No entanto, sugestões e feedbacks são bem-vindos.
+
+## Licença
+Este projeto está sob a licença MIT. Consulte o arquivo LICENSE para obter mais informações.
