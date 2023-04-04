@@ -17,34 +17,38 @@
 - Corrigido o bug em que o monstro tomava dano, mas o personagem principal não (criei o godmode sem querer);
 - Limpei algumas partes do código e adicionei comentários para facilitar a manutenção do mesmo.
 
-### Mar 3, 2023
+### Mar 3, 2023 ([#5d47bea](https://github.com/EcthorSilva/souls.txt/pull/5))
 - Criei uma função que contém o loop da batalha para poder repeti-la mais vezes no futuro.
 
-### Mar 3, 2023
+### Mar 3, 2023 ([#f00f7d9](https://github.com/EcthorSilva/souls.txt/pull/6))
 - Durante a revisão do código percebi que o `getDestreza()` estava retornando para a vida, corrigi e agora o sistema de fuga esta funcionando como deveria.
-### Mar 3, 2023
+
+### Mar 3, 2023 ([#65072dd](https://github.com/EcthorSilva/souls.txt/pull/7))
 - Alterei a função `atacar()` do monstro para que funcione da mesma forma que o personagem (Ataque aleatório com base nos status predefinidos);
 - Alterei a condicional do Ataque do Monstro para caso o valor do dano for igual ou menor que zero ele exiba uma mensagem informando `"O " + monstro.getNome() + " não conseguiu te atacar!"`;
 - Fiz um novo balanceamento nos status dos monstros para dar uma dificuldade elevada ao jogo;
 - Deixei algumas saídas comentadas temporariamente para facilitar a visualização das informações no console enquanto termino de ajustar alguns pontos do jogo.
-### Mar 7, 2023
+
+### Mar 7, 2023 (#)
 - Alterei o sistema de defesa para o personagem só tomar metade do dano quando estiver defendendo.
-### Mar 7, 2023
+
+### Mar 7, 2023 (#)
 - Fiz uma pesquisa e vi que seria melhor alterar os atributos para protected para permitir acesso direto pelas subclasses;
 - Organizei o código para agrupar os getters e setters dos atributos.
-### Mar 22, 2023
+
+### Mar 22, 2023 (#)
 - Iniciei o processo de refatoração do código começando com a classe personagem;
 - Fiz algumas alterações na classe `Game.Java` adicionando a função a função `clearConsole()` e `delay()` com o intuito de facilitar a leitura do jogador durante o jogo;
 - Criei uma função para exibir a vida do personagem e do monstro, assim podemos tomar melhores decisões durante a batalha.
 
-### Mar 22, 2023
+### Mar 22, 2023 (#)
 - Adicionei um status de defesa para o personagem, agora é exibido o dano pela metade caso o status de defesa seja verdadeiro;
 > Nota: No início da batalha a variável "defender" é definida como "false". Se o jogador optar por "defender", o jogo atribuirá o valor "true" à variável "defender". O monstro atacará e o status de "defesa" passará por uma condicional. Se o valor de "defender" for diferente de "falso", o jogo exibirá metade do dano causado pelo monstro e reatribuirá novamente o valor "falso" à variável "defender".
 
-### Mar 24, 2023
+### Mar 24, 2023 (#)
 - Troquei alguns `println` para `printf`.
 
-### Apr 3, 2023
+### Apr 3, 2023 (#)
 - Criei uma função para saber se o personagem ainda esta vivo; 
 - No momento fiz uma função para criar o personagem, assim posso usar o mesmo personagem em varias funções diferentes;
 - Estou alterando completamente a historia do jogo, acho que já é a terceira vez, e separando cada parte em Atos;
