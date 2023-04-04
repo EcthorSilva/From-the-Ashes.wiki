@@ -1,27 +1,35 @@
 > Nota: Estou trazendo todas as atualizações presentes no README.md para a Wiki, lá vou deixar apenas as ultimas atualizações que estou fazendo, assim teremos uma boa leitura de todas as informações. Lembrando que temos todas as notas de atualizações nos Pull Requests fechados.
 
-### Feb, 23 ([#62f8370](https://github.com/EcthorSilva/souls.txt/pull/1))
+### Feb 23, 2023 ([#62f8370](https://github.com/EcthorSilva/souls.txt/pull/1))
 - Alterei o script de cada um dos personagens para que os danos sejam aleatórios, mas com base nos status predefinidos.
-### Feb, 24 ([#111b203](https://github.com/EcthorSilva/souls.txt/pull/2))
+
+### Feb 24, 2023 ([#111b203](https://github.com/EcthorSilva/souls.txt/pull/2))
 - Criei um menu principal onde temos as opções de _Introdução_, _Jogar_, _Créditos_ e _Sair_;
 - Adicionei uma função com o objetivo de limpar o console e auxiliar na leitura das informações;
-- Adicionei uma função que adiciona um pequeno atraso nos textos apresentados no console para dar impressão de jogo antigo;
-### Feb, 24 [(d9dc45b)](https://github.com/EcthorSilva/souls.txt/pull/3)
+- Adicionei uma função que adiciona um pequeno atraso nos textos apresentados no console para dar impressão de jogo antigo.
+
+### Feb 24, 2023 ([#d9dc45b](https://github.com/EcthorSilva/souls.txt/pull/3))
 - Adicionei um atributo de destreza para ser usado posteriormente;
-- Refiz todo a aventura para dar mais opções ao jogador e deixar o jogo dinâmico;
-### Feb, 25 [(69bc1ea)](https://github.com/EcthorSilva/souls.txt/pull/4)
+- Refiz todo a aventura para dar mais opções ao jogador e deixar o jogo dinâmico.
+
+### Feb 25, 2023 ([#69bc1ea](https://github.com/EcthorSilva/souls.txt/pull/4))
 - Após alguns testes realizei um balanceamento básico para igualar os monstros e o personagem principal.
 - Corrigido o bug em que o monstro tomava dano, mas o personagem principal não (criei o godmode sem querer);
-- Limpei algumas partes do código e adicionei comentários para facilitar a manutenção do mesmo;
+- Limpei algumas partes do código e adicionei comentários para facilitar a manutenção do mesmo.
 
-
+### Mar 3, 2023
 - Criei uma função que contém o loop da batalha para poder repeti-la mais vezes no futuro;
+
+### Mar 3, 2023
 - Durante a revisão do código percebi que o `getDestreza()` estava retornando para a vida, corrigi e agora o sistema de fuga esta funcionando como deveria;
+### Mar 3, 2023
 - Alterei a função `atacar()` do monstro para que funcione da mesma forma que o personagem (Ataque aleatório com base nos status predefinidos);
 - Alterei a condicional do Ataque do Monstro para caso o valor do dano for igual ou menor que zero ele exiba uma mensagem informando `"O " + monstro.getNome() + " não conseguiu te atacar!"`;
 - Fiz um novo balanceamento nos status dos monstros para dar uma dificuldade elevada ao jogo;
 - Deixei algumas saídas comentadas temporariamente para facilitar a visualização das informações no console enquanto termino de ajustar alguns pontos do jogo;
+Mar 7, 2023
 - Alterei o sistema de defesa para o personagem só tomar metade do dano quando estiver defendendo;
+
 - Iniciei o processo de refatoração do código começando com a classe personagem;
 - Fiz algumas alterações na classe `Game.Java` adicionando a função a função `clearConsole()` e `delay()` com o intuito de facilitar a leitura do jogador durante o jogo;
 - Criei uma função para exibir a vida do personagem e do monstro, assim podemos tomar melhores decisões durante a batalha;
