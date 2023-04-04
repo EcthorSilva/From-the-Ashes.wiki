@@ -1,1 +1,2 @@
-Desenvolvido por Ecthor Silva para a disciplina Projeto Integrador: Desenvolvimento De Lógica.
+Desenvolvido por Ecthor Silva para a disciplina Projeto Integrador: Desenvolvimento De Lógica.  
+1° Semestre do curso superior em Tecnologia em Analise e Desenvolvimento de Sistemas do Centro Universitário Senac.
