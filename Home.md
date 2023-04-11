@@ -13,8 +13,9 @@ A **opção 1** apresenta uma breve introdução do enredo do jogo, a **opção 
 
 Existem várias funções auxiliares que são usadas na estrutura do jogo como, por exemplo, `delay()` que adiciona um atraso para dar uma sensação mais realista ao jogo, temos também a função `clearConsole()` que limpa o console para remover mensagens antigas e manter o console do jogo limpo e organizado. Para as batalhas temos a função `gerarMonstroAleatorio()` que é usada para gerar aleatoriamente um monstro para lutar contra o jogador, esta função esta ligada ao `loopBatalha()` que controla o combate e atualiza as estatísticas do personagem e do monstro a cada turno.
 
-> Nota: Durante a toda a documentação vou separar algumas partes do código para explica a logica por trás de cada uma delas.  
-> Nota 2: A função `clearConsole()` só funciona no VS Code, tentei criar uma função para o IntelliJ mas como ele não usa um terminal real nenhum comando usado estava funcionando.
+> Nota: A função `clearConsole()` só funciona no VS Code, tentei criar uma função para o IntelliJ mas como ele não usa um terminal real nenhum comando usado estava funcionando.
+
+Durante a toda a documentação irei separar algumas partes do código para explica a logica por trás de cada uma delas.  
 
 ### Principais Funcionalidades
 
