@@ -17,14 +17,14 @@ Existem várias funções auxiliares que são usadas na estrutura do jogo como, 
 
 Durante a toda a documentação irei separar algumas partes do código para explica a logica por trás de cada uma delas.  
 
-### Principais Funcionalidades
+### Principais Funcionalidades do Jogo
 
 - Seleção da classe do personagem;
 - Exploração;
 - Combate por turno.
 
 ## Como utilizar
-Para utilizar o jogo, é necessário ter instalado uma IDE para a linguagem Java, como Eclipse ou IntelliJ IDEA. Após clonar ou baixar o repositório, abra o projeto na IDE e execute a classe __"Game.java"__ para iniciar o jogo.
+Para utilizar o jogo, é necessário ter instalado uma IDE para a linguagem Java, como Eclipse, IntelliJ IDEA ou até mesmo o VS Code com o _Extension Pack for Java_. Após clonar ou baixar o repositório, abra o projeto na IDE e execute a classe __"Game.java"__ para iniciar o jogo.
 
 ## Contribuição
 Este projeto foi desenvolvido para fins educacionais, portanto, não aceitamos contribuições para o mesmo. No entanto, sugestões e feedbacks são bem-vindos.
