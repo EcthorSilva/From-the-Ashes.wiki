@@ -1,4 +1,4 @@
-### Main
+## Main
 
 Vamos começar pela função principal do jogo. 
 
@@ -74,7 +74,7 @@ Primeiro eu criei um objeto Scanner para que o jogador possa inserir dados ao lo
         scanner.close();
     }
 ```
-### Jogar
+## Jogar
 
 A função `jogar()` é a responsável por iniciar o jogo e apresentar uma breve introdução ao enredo do jogo, ela cria um objeto scanner para que o jogador possa introduzir os dados ao longo do jogo, como a escolha da classe do personagem.
 
