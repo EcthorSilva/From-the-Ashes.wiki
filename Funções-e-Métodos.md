@@ -2,7 +2,7 @@
 
 Vamos começar pela função principal do jogo. 
 
-Primeiro eu criei um objeto Scanner para que o jogador possa inserir dados ao longo do jogo. Depois da tela de boas vindas um loop  é iniciado para mostrar o menu principal. Dependendo da escolha do usuário, o menu pode exibir uma breve introdução ao universo do jogo, iniciar o jogo por meio da função jogar(), mostrar a tela de créditos ou, caso o usuário selecione a opção sair, definir a variável "sair" como true e interromper o loop while. Se o usuário digitar uma opção inválida, uma mensagem de opção inválida será exibida e o loop `while` continuará.
+Primeiro eu criei um objeto Scanner para que o jogador possa inserir a opção desejada no menu. Depois da tela de boas vindas um loop  é iniciado para mostrar o menu principal. Dependendo da escolha do usuário, o menu pode exibir uma breve introdução ao universo do jogo, iniciar o jogo por meio da função jogar(), mostrar a tela de créditos ou, caso o usuário selecione a opção sair, definir a variável "sair" como true e interromper o loop while. Se o usuário digitar uma opção inválida, uma mensagem de opção inválida será exibida e o loop `while` continuará.
 
 > Nota: Durante a aula, o professor informou que o Do While é uma ótima opção para criar menus, mas eu preferi permanecer na minha zona de conforto.
 
