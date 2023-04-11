@@ -4,7 +4,7 @@ Vamos começar pela função principal do jogo.
 
 Primeiro eu criei um objeto Scanner para que o jogador possa inserir a opção desejada no menu. Depois da tela de boas vindas um loop  é iniciado para mostrar o menu principal. Dependendo da escolha do usuário, o menu pode exibir uma breve introdução ao universo do jogo, iniciar o jogo por meio da função jogar(), mostrar a tela de créditos ou, caso o usuário selecione a opção sair, definir a variável "sair" como true e interromper o loop while. Se o usuário digitar uma opção inválida, uma mensagem de opção inválida será exibida e o loop `while` continuará.
 
-> Nota: Durante a aula, o professor informou que o Do While é uma ótima opção para criar menus, mas eu preferi permanecer na minha zona de conforto.
+> Nota: Durante a aula, o professor informou que o Do While é uma ótima opção para criar menus, mas preferi permanecer na minha zona de conforto por este motivo optei por usar while e não do while.
 
 > Nota sobre o `scanner.close()`: Como informei no Pull Request [#14](https://github.com/EcthorSilva/From-the-Ashes/pull/14) durante toda a produção deste jogo eu recebia um alerta do VS Code referente ao Scanner definido nessa função principal que dizia "Resource leak: 'scanner' is never closed Java(536871799)", o próprio VS Code orientava a usar um `try-with-resources`, mas não achei uma saída muito elegante, com um pouco de pesquisa consegui encontrar este método chamado `scanner.close()`, agora não temos mais vazamento de recursos.
 
