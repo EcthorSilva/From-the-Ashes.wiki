@@ -9,7 +9,7 @@ Primeiro eu criei um objeto Scanner para que o jogador possa inserir dados ao lo
 > Nota sobre o `scanner.close()`: Como informei no Pull Request [#14](https://github.com/EcthorSilva/souls.txt/pull/14) durante toda a produção deste jogo eu recebia um alerta do VS Code referente ao Scanner definido nessa função principal que dizia "Resource leak: 'scanner' is never closed Java(536871799)", o próprio VS Code orientava a usar um `try-with-resources`, mas não achei uma saída muito elegante, com um pouco de pesquisa consegui encontrar este método chamado `scanner.close()`, agora não temos mais vazamento de recursos.
 
 ```Java
-public static void main(String[] args) {
+    public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         boolean sair = false;
 
@@ -72,6 +72,43 @@ public static void main(String[] args) {
             }
         }
         scanner.close();
+    }
+```
+### Jogar
+
+A função `jogar()` é a responsável por iniciar o jogo e apresentar uma breve introdução ao enredo do jogo, ela cria um objeto scanner para que o jogador possa introduzir os dados ao longo do jogo, como a escolha da classe do personagem.
+
+A função continua com a criação do personagem do jogador através da função `criarPersonagem()` e, em seguida, apresenta o Ato I ao jogador jogo. Por fim, ao finalizar o primeiro ato, a função imprime uma mensagem indicando o fim do Ato em questão e solicita que o jogador pressione Enter para continuar com os próximos atos da historia.
+
+```Java
+    public static void jogar(){
+        Scanner scanner = new Scanner(System.in);
+
+        clearConsole(); // Limpa o console
+        System.out.print("Carregando...");
+        delay(1000); // Adiciona atraso 
+        clearConsole(); // Limpa o console
+        delay(1000); // Adiciona atraso 
+        System.out.printf("Era uma vez um mundo governado por deuses poderosos, onde humanos e criaturas das trevas lutavam pela sobrevivência. \nA humanidade vivia em cidades fortificadas, protegidas por muros altos e magia antiga. No entanto, mesmo com todos esses recursos, uma ameaça se aproximava do horizonte.\n");
+        delay(1000); // Adiciona atraso
+        System.out.println(" ");
+        System.out.printf("Rumores surgiram de que um grande demônio estava se aproximando, liderando um exército de monstros e demônios das profundezas do submundo. \nO demônio era conhecido como o Rei Demônio e muitos acreditavam que sua chegada marcaria o fim do mundo.\n");
+        delay(1500); // Adiciona atraso
+        
+        // Criar personagem
+        Personagem personagem = criarPersonagem(scanner);
+
+        delay(1500);
+        System.out.printf("\n\n-- ATO I --\n\n");
+        delay(1500);
+        
+        // Ato I - Parte 1
+        visitarTaverna(personagem, scanner);
+
+        System.out.printf("\n-- Fim do ATO I --\n");
+        System.out.printf("\nPressione Enter para continuar...");
+        scanner.nextLine(); // Avança para a próxima linha
+        clearConsole(); // Limpa o console
     }
 ```
 
