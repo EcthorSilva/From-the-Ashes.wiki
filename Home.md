@@ -1,9 +1,9 @@
-# Bem vindo a documentação de Souls.txt
+# Bem vindo a documentação de From the Ashes 
 
 Nesta documentação, você encontrará informações sobre como jogar, como as funções auxiliares utilizadas na estrutura do jogo funcionam, e o enredo da história.
 
 ## Introdução
-Souls.txt é um pequeno RPG textual baseado em console que apresenta um enredo de fantasia. O usuário assume o papel de um herói em um mundo mágico que está sendo ameaçado por uma força maligna liderada pelo Rei Demônio. A história é dividida em atos, cada ato é composto por três ou mais e partes, e o jogador deve tomar algumas decisões ao longo do caminho que poderão afetar o resultado da historia.
+From the Ashes é um pequeno RPG textual baseado em console que apresenta um enredo de fantasia. O usuário assume o papel de um herói em um mundo mágico que está sendo ameaçado por uma força maligna liderada pelo Rei Demônio. A história é dividida em atos, cada ato é composto por três ou mais e partes, e o jogador deve tomar algumas decisões ao longo do caminho que poderão afetar o resultado da historia.
 
 ## Estrutura do jogo
 
