@@ -6,7 +6,7 @@ Primeiro eu criei um objeto Scanner para que o jogador possa inserir dados ao lo
 
 > Nota: Durante a aula, o professor informou que o Do While é uma ótima opção para criar menus, mas eu preferi permanecer na minha zona de conforto.
 
-> Nota sobre o `scanner.close()`: Como informei no Pull Request [#14](https://github.com/EcthorSilva/souls.txt/pull/14) durante toda a produção deste jogo eu recebia um alerta do VS Code referente ao Scanner definido nessa função principal que dizia "Resource leak: 'scanner' is never closed Java(536871799)", o próprio VS Code orientava a usar um `try-with-resources`, mas não achei uma saída muito elegante, com um pouco de pesquisa consegui encontrar este método chamado `scanner.close()`, agora não temos mais vazamento de recursos.
+> Nota sobre o `scanner.close()`: Como informei no Pull Request [#14](https://github.com/EcthorSilva/From-the-Ashes/pull/14) durante toda a produção deste jogo eu recebia um alerta do VS Code referente ao Scanner definido nessa função principal que dizia "Resource leak: 'scanner' is never closed Java(536871799)", o próprio VS Code orientava a usar um `try-with-resources`, mas não achei uma saída muito elegante, com um pouco de pesquisa consegui encontrar este método chamado `scanner.close()`, agora não temos mais vazamento de recursos.
 
 ```Java
     public static void main(String[] args) {
@@ -15,7 +15,7 @@ Primeiro eu criei um objeto Scanner para que o jogador possa inserir dados ao lo
 
         // Boas vindas
         clearConsole(); // Limpa o console
-        System.out.printf("Bem-vindo ao Souls.txt\n");
+        System.out.printf("Bem-vindo ao From the Ashes\n");
         System.out.printf("\nPressione Enter para iniciar o jogo...");
         scanner.nextLine(); // Avança para a próxima linha
         
