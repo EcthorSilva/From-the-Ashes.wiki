@@ -59,3 +59,23 @@
 - Adicionei uma vareavel arma para cada uma das classes, assim posso referenciar a arma de cada um dos personagens ao longo da narrativa;
 - Separei a historia do ATO I em três funções, assim consigo transitar pela historia de forma eficiente;
 - Durante toda a produção deste jogo eu recebia um alerta referente ao primeiro Scanner que dizia "_Resource leak: 'scanner' is never closed Java(536871799)_", o próprio VS Code orienta a usar um `try-with-resources`, mas não acho uma saída elegante, com um pouco de pesquisa consegui encontrar um método chamado `scanner.close();`, agora não temos mais vazamento de recursos.
+
+### Apr 13, 2023 ([#7e0a327](https://github.com/EcthorSilva/From-the-Ashes/pull/15))
+- Alterei o nome do jogo de Souls txt para From The Ashes;
+- Alterei as variáveis das classes personagem e monstro de `public` para `private` após uma conversa com o Prof. Fernando Almeida que da aula de Algoritmos e Programação I;
+- Removi algumas linhas de código que estavam ali desnecessariamente e alterei alguns comentários;
+- Removi a frase de ataque da função `loopBatalha()` e coloquei uma diferente na função `atacar()` na classe de cada um dos personagens;
+- Removi a função defender das classes dos personagens pois eu não esta utilizando.
+
+### Apr 13, 2023 ([#55606e5](https://github.com/EcthorSilva/From-the-Ashes/pull/16))
+- adicionei uma variável para a cura;
+- criei uma função para achar a cura;
+- tornei a variável defendendo como global na classe main.
+
+### Apr 15, 2023 ([#d2fa196](https://github.com/EcthorSilva/From-the-Ashes/pull/17))
+
+- Tirei o calculo da chance de cura e transformei ele em uma função chamada `fugir();` presente nas classes dos personagens para funcionar da mesma forma que a função `atacar();`;
+- Fiz um pequeno balanceamento nos status dos personagens e monstros;
+- Criei uma função `acharCura();` e outra `usarCura();`, e adicionei elas a classe Personagem;
+- Criei uma classe Clérigo como referencia ao Patches do Dark Souls;
+- Movi todos as Funções Auxiliares para a classe Métodos e as Funções da Historia para a classe Atos seguindo a dica do professor Fernando de *Algoritmos e Programação I*.
